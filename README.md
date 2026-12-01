@@ -1,5 +1,4 @@
-# Fly With Me — travel website
-
+# Fly With Me — A Travel Website
 A complete static travel site: tour packages, Bali stays, live availability, a full booking flow, customer accounts and an admin dashboard. Plain HTML, CSS and JavaScript, so there's no build step and no dependencies.
 
 ![Fly With Me home page](docs/screenshots/home.webp)
