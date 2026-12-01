@@ -3,27 +3,6 @@ A complete static travel site: tour packages, Bali stays, live availability, a f
 
 ![Fly With Me home page](docs/screenshots/home.webp)
 
-## Screenshots
-
-<table>
-  <tr>
-    <td width="50%"><b>Tour packages</b> — filters, sorting and wishlist<br><img src="docs/screenshots/packages.webp" alt="Tour packages listing with filters"></td>
-    <td width="50%"><b>Package details</b> — gallery, itinerary and live booking box<br><img src="docs/screenshots/package-detail.webp" alt="Package detail page"></td>
-  </tr>
-  <tr>
-    <td><b>Stays in Bali</b> — date search with room availability<br><img src="docs/screenshots/stays.webp" alt="Stays page with availability"></td>
-    <td><b>Checkout</b> — four-step booking with price summary<br><img src="docs/screenshots/checkout.webp" alt="Checkout page"><br><br><b>Admin dashboard</b> — bookings, catalogue editor, messages<br><img src="docs/screenshots/admin.webp" alt="Admin dashboard"></td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="25%"><b>Mobile — home</b><br><img src="docs/screenshots/mobile-home.webp" alt="Home page on mobile"></td>
-    <td width="25%"><b>Mobile — stay details</b><br><img src="docs/screenshots/mobile-detail.webp" alt="Stay detail page on mobile"></td>
-    <td width="50%"><b>Full home page</b><br><a href="docs/screenshots/home-full.webp"><img src="docs/screenshots/home-full.webp" alt="Full-length home page" height="560"></a><br><sub>Click to view full size</sub></td>
-  </tr>
-</table>
-
 ## Run it locally
 
 The pages load data with JavaScript, so serve the folder over HTTP rather than opening the files directly:
