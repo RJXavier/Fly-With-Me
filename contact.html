@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact us | Fly With Me</title>
+  <meta name="description" content="Call, email or message our travel team. We usually reply within one business day.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact us | Fly With Me">
+  <meta property="og:description" content="Call, email or message our travel team. We usually reply within one business day.">
+  <meta property="og:image" content="assets/images/gallery-4.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#223645">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body id="top" data-nav="contact">
+
+  <main id="main">
+  
+    <section class="page-hero" style="background-image:url('assets/images/gallery-4.webp')">
+      <div class="container">
+        <ol class="breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">Contact</li></ol>
+        <h1 class="h1">Contact us</h1>
+        <p class="hero-text">We'd love to hear from you. We usually reply within one business day.</p>
+      </div>
+    </section>
+  
+    <section class="section">
+      <div class="container two-col" style="align-items:start;gap:40px">
+  
+        <form class="panel form-grid cols-2" data-contact novalidate aria-labelledby="form-title">
+          <h2 class="h3 span-2" id="form-title">Send us a message</h2>
+          <div class="field"><label for="c-name">Your name</label><input id="c-name" name="name" class="input-field" required autocomplete="name" data-error="Please tell us your name."></div>
+          <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" class="input-field" required autocomplete="email" data-error="Please enter a valid email so we can reply."></div>
+          <div class="field"><label for="c-phone">Phone <span class="muted">(optional)</span></label><input id="c-phone" name="phone" type="tel" class="input-field" autocomplete="tel"></div>
+          <div class="field"><label for="c-topic">Topic</label>
+            <select id="c-topic" name="topic" class="input-field">
+              <option>General question</option><option>New booking</option><option>Existing booking</option><option>Tailor-made trip</option><option>Group or corporate travel</option><option>Feedback</option>
+            </select></div>
+          <div class="field span-2"><label for="c-subject">Subject</label><input id="c-subject" name="subject" class="input-field" required maxlength="120" data-error="Please add a short subject."></div>
+          <div class="field span-2"><label for="c-ref">Booking reference <span class="muted">(if you have one)</span></label><input id="c-ref" name="bookingRef" class="input-field" placeholder="FWM-XXXXXX"></div>
+          <div class="field span-2"><label for="c-msg">Message</label><textarea id="c-msg" name="message" class="input-field" required minlength="10" maxlength="2000" data-error="Please write a message of at least 10 characters."></textarea></div>
+          <div class="field span-2"><label class="check"><input type="checkbox" name="consent" required> <span>I agree that Fly With Me may use these details to reply to me (<a class="link" href="privacy.html">privacy policy</a>).</span></label><p class="field-error">Please tick this box so we can reply.</p></div>
+          <!-- honeypot: real users never see or fill this -->
+          <div aria-hidden="true" style="position:absolute;left:-9999px"><label for="c-web">Website</label><input id="c-web" name="website" tabindex="-1" autocomplete="off"></div>
+          <div class="span-2" data-msg role="status" aria-live="polite"></div>
+          <button type="submit" class="btn btn-primary span-2" style="justify-self:start">Send message</button>
+        </form>
+  
+        <div>
+          <p class="section-subtitle">Get in touch</p>
+          <h2 class="h2 section-title">Talk to a real person</h2>
+          <p class="section-text">Questions about our packages, help with a booking, or a trip story to share — our team is here for you.</p>
+          <ul class="contact-cards" style="margin-bottom:30px">
+            <li class="contact-card"><span class="feature-icon"><ion-icon name="call-outline" aria-hidden="true"></ion-icon></span><div><strong>Phone</strong><a class="link" data-phone></a><p class="muted">Mon–Fri 8am–6pm AEST · 24/7 for travellers</p></div></li>
+            <li class="contact-card"><span class="feature-icon"><ion-icon name="mail-outline" aria-hidden="true"></ion-icon></span><div><strong>Email</strong><a class="link" data-email></a><p class="muted">Replies within 1 business day</p></div></li>
+            <li class="contact-card"><span class="feature-icon"><ion-icon name="location-outline" aria-hidden="true"></ion-icon></span><div><strong>Office</strong><address data-address></address><p class="muted">Visits by appointment</p></div></li>
+            <li class="contact-card"><span class="feature-icon"><ion-icon name="help-circle-outline" aria-hidden="true"></ion-icon></span><div><strong>Quick answers</strong><a class="link" href="faq.html">Read our FAQ</a><p class="muted">Payments, cancellations, visas</p></div></li>
+          </ul>
+          <iframe class="map-frame" title="Map of our Wollongong office" loading="lazy"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=150.86,-34.45,150.92,-34.40&layer=mapnik&marker=-34.4248,150.8931"></iframe>
+        </div>
+  
+      </div>
+    </section>
+  
+  </main>
+
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/store.js" defer></script>
+  <script src="assets/js/ui.js" defer></script>
+  <script src="assets/js/pages/contact.js" defer></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

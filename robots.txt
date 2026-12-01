@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /account.html
+Disallow: /admin.html
+Disallow: /checkout.html
+
+# Replace with your real domain once deployed
+Sitemap: https://www.example.com/sitemap.xml

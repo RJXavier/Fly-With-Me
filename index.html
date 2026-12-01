@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fly With Me — Journeys to explore the world</title>
+  <meta name="description" content="Small-group tours and hand-picked stays in Bali, Japan, Greece, Vietnam and beyond. Book online with instant availability.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fly With Me — Journeys to explore the world">
+  <meta property="og:description" content="Small-group tours and hand-picked stays. Book online with instant availability.">
+  <meta property="og:image" content="assets/images/hero-banner.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#223645">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/images/hero-banner.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"TravelAgency","name":"Fly With Me","telephone":"+64 045 955 068","email":"info@flywithme.com","address":{"@type":"PostalAddress","addressLocality":"Wollongong","postalCode":"2500","addressCountry":"AU"}}
+  </script>
+</head>
+
+<body id="top" data-nav="home">
+
+  <main id="main">
+    <article>
+
+      <!-- #HERO -->
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="container">
+          <h1 class="h1 hero-title" id="hero-title">Journeys to explore <span class="hl">the world</span></h1>
+          <p class="hero-text">Discover the world, one iconic destination at a time. Small groups, local guides and stays we've checked ourselves.</p>
+          <div class="btn-group">
+            <a href="packages.html" class="btn btn-primary">Explore packages</a>
+            <a href="stays.html" class="btn btn-secondary">Find a stay</a>
+          </div>
+        </div>
+        <a href="#location" class="scroll-cue" aria-label="Scroll to popular locations"><ion-icon name="chevron-down" aria-hidden="true"></ion-icon></a>
+      </section>
+
+      <!-- #TOUR SEARCH -->
+      <section class="tour-search" aria-labelledby="search-title">
+        <div class="container">
+          <h2 class="h2 section-title" id="search-title">Plan your next trip</h2>
+          <p class="section-text">Tell us where and when — we'll show you what's available.</p>
+
+          <form action="packages.html" class="tour-search-form" role="search">
+            <div class="input-wrapper">
+              <label for="q" class="input-label">Where to?</label>
+              <input type="text" name="q" id="q" list="dest-list" placeholder="Destination or country" class="input-field" autocomplete="off">
+              <datalist id="dest-list"></datalist>
+            </div>
+            <div class="input-wrapper">
+              <label for="month" class="input-label">Travel month</label>
+              <input type="month" name="month" id="month" class="input-field">
+            </div>
+            <div class="input-wrapper">
+              <label for="guests" class="input-label">Travellers</label>
+              <input type="number" name="guests" id="guests" min="1" max="20" value="2" class="input-field">
+            </div>
+            <div class="input-wrapper">
+              <label for="maxPrice" class="input-label">Budget per person</label>
+              <select name="maxPrice" id="maxPrice" class="input-field">
+                <option value="">Any budget</option>
+                <option value="750">Up to $750</option>
+                <option value="1000">Up to $1,000</option>
+                <option value="1500">Up to $1,500</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-secondary"><ion-icon name="search" aria-hidden="true"></ion-icon>Search trips</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- #POPULAR -->
+      <section class="section popular" id="location" aria-labelledby="pop-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-subtitle">Uncover</p>
+            <h2 class="h2 section-title" id="pop-title">Popular locations</h2>
+            <p class="section-text">Discover hidden gems, savour local flavours and create unforgettable memories in the places you've always wanted to visit.</p>
+          </div>
+          <ul class="popular-list" data-destinations></ul>
+          <a href="destinations.html" class="btn btn-primary btn-center" data-i18n="cta.allDestinations">More locations</a>
+        </div>
+      </section>
+
+      <!-- #PACKAGE -->
+      <section class="section package section-alt" id="package" aria-labelledby="pkg-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-subtitle">Popular packages</p>
+            <h2 class="h2 section-title" id="pkg-title">Check out our packages</h2>
+            <p class="section-text">Curated journeys with accommodation, transport and guided tours included — hassle-free and unforgettable.</p>
+          </div>
+          <ul class="package-list" data-packages></ul>
+          <a href="packages.html" class="btn btn-primary btn-center" data-i18n="cta.allPackages">View all packages</a>
+        </div>
+      </section>
+
+      <!-- #WHY US -->
+      <section class="section" aria-labelledby="why-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-subtitle">Why travel with us</p>
+            <h2 class="h2 section-title" id="why-title">Travel made simple</h2>
+            <p class="section-text">Everything you need to book with confidence, from the first idea to the flight home.</p>
+          </div>
+          <ul class="feature-list cols-4">
+            <li class="feature-card reveal">
+              <div class="feature-icon"><ion-icon name="people-outline" aria-hidden="true"></ion-icon></div>
+              <h3 class="h4">Small groups</h3>
+              <p class="card-text">Never more than 16 travellers, so you get the guide's attention — and the best spots.</p>
+            </li>
+            <li class="feature-card reveal">
+              <div class="feature-icon"><ion-icon name="calendar-outline" aria-hidden="true"></ion-icon></div>
+              <h3 class="h4">Live availability</h3>
+              <p class="card-text">See real seats and rooms left before you book. No waiting for a quote.</p>
+            </li>
+            <li class="feature-card reveal">
+              <div class="feature-icon"><ion-icon name="shield-checkmark-outline" aria-hidden="true"></ion-icon></div>
+              <h3 class="h4">Flexible booking</h3>
+              <p class="card-text">Free cancellation up to 30 days before departure on every package.</p>
+            </li>
+            <li class="feature-card reveal">
+              <div class="feature-icon"><ion-icon name="headset-outline" aria-hidden="true"></ion-icon></div>
+              <h3 class="h4">24/7 support</h3>
+              <p class="card-text">A real person on the phone whenever you need us, wherever you are.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- #STATS -->
+      <section class="stats-band" aria-label="Fly With Me in numbers">
+        <div class="container">
+          <ul class="stats-list">
+            <li><p class="stat-value" data-count="12000">12,000+</p><p class="stat-label">Happy travellers</p></li>
+            <li><p class="stat-value" data-count="40">40+</p><p class="stat-label">Destinations</p></li>
+            <li><p class="stat-value">4.8/5</p><p class="stat-label">Average rating</p></li>
+            <li><p class="stat-value" data-count="15">15</p><p class="stat-label">Years of experience</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- #GALLERY -->
+      <section class="section gallery" id="gallery" aria-labelledby="gal-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-subtitle">Photo gallery</p>
+            <h2 class="h2 section-title" id="gal-title">Memories from all over the world</h2>
+            <p class="section-text">Dreaming of your next getaway? Let these moments from our travellers inspire your wanderlust.</p>
+          </div>
+          <ul class="gallery-list" data-gallery>
+            <li class="gallery-item"><button type="button"><figure class="gallery-image"><img src="assets/images/gallery-1.webp" alt="Stargazing beside a campfire on a mountain ridge" loading="lazy" width="600" height="338"></figure></button></li>
+            <li class="gallery-item"><button type="button"><figure class="gallery-image"><img src="assets/images/gallery-2.webp" alt="Couple hiking in the mountains" loading="lazy" width="600" height="345"></figure></button></li>
+            <li class="gallery-item"><button type="button"><figure class="gallery-image"><img src="assets/images/gallery-3.webp" alt="Traveller celebrating above an alpine lake" loading="lazy" width="600" height="338"></figure></button></li>
+            <li class="gallery-item"><button type="button"><figure class="gallery-image"><img src="assets/images/gallery-4.webp" alt="Hiker looking out over green peaks" loading="lazy" width="600" height="400"></figure></button></li>
+            <li class="gallery-item"><button type="button"><figure class="gallery-image"><img src="assets/images/gallery-5.webp" alt="Smiling traveller with a map in front of the Colosseum" loading="lazy" width="600" height="338"></figure></button></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- #TESTIMONIALS -->
+      <section class="section section-alt" aria-labelledby="test-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-subtitle">Testimonials</p>
+            <h2 class="h2 section-title" id="test-title">What travellers say</h2>
+            <p class="section-text">Real words from people who travelled with us this year.</p>
+          </div>
+          <div class="carousel" data-carousel>
+            <ul class="carousel-track" data-testimonials tabindex="0" aria-label="Testimonials, scroll horizontally"></ul>
+            <div class="carousel-nav">
+              <button type="button" data-dir="-1" aria-label="Previous testimonial"><ion-icon name="arrow-back"></ion-icon></button>
+              <button type="button" data-dir="1" aria-label="Next testimonial"><ion-icon name="arrow-forward"></ion-icon></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- #CTA -->
+      <section class="cta" id="contact" aria-labelledby="cta-title">
+        <div class="container">
+          <div class="cta-content">
+            <p class="section-subtitle">Contact us</p>
+            <h2 class="h2 section-title" id="cta-title">Have fun with us. Remember us!</h2>
+            <p class="section-text">Questions about a package, need help with a booking, or want to share your travel stories? Our team is here to help.</p>
+          </div>
+          <div class="btn-group">
+            <a href="contact.html" class="btn btn-secondary" data-i18n="cta.contact">Contact us</a>
+          </div>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/store.js" defer></script>
+  <script src="assets/js/ui.js" defer></script>
+  <script src="assets/js/pages/home.js" defer></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

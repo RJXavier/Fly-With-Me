@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://www.example.com with your real domain once deployed -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.example.com/</loc></url>
+  <url><loc>https://www.example.com/destinations.html</loc></url>
+  <url><loc>https://www.example.com/packages.html</loc></url>
+  <url><loc>https://www.example.com/stays.html</loc></url>
+  <url><loc>https://www.example.com/about.html</loc></url>
+  <url><loc>https://www.example.com/contact.html</loc></url>
+  <url><loc>https://www.example.com/faq.html</loc></url>
+  <url><loc>https://www.example.com/privacy.html</loc></url>
+  <url><loc>https://www.example.com/terms.html</loc></url>
+  <url><loc>https://www.example.com/detail.html?type=package&amp;id=bali-magic</loc></url>
+  <url><loc>https://www.example.com/detail.html?type=package&amp;id=son-doong-adventure</loc></url>
+  <url><loc>https://www.example.com/detail.html?type=package&amp;id=greece-weekend</loc></url>
+  <url><loc>https://www.example.com/detail.html?type=package&amp;id=kyoto-temples</loc></url>
+  <url><loc>https://www.example.com/detail.html?type=package&amp;id=dubai-skyline</loc></url>
+  <url><loc>https://www.example.com/detail.html?type=package&amp;id=san-miguel-culture</loc></url>
+  <url><loc>https://www.example.com/detail.html?type=package&amp;id=rome-classics</loc></url>
+  <url><loc>https://www.example.com/detail.html?type=package&amp;id=dolomites-hike</loc></url>
+  <url><loc>https://www.example.com/detail.html?type=stay&amp;id=swan-paradise</loc></url>
+  <url><loc>https://www.example.com/detail.html?type=stay&amp;id=keramas-villas</loc></url>
+  <url><loc>https://www.example.com/detail.html?type=stay&amp;id=aashaya-jasri</loc></url>
+  <url><loc>https://www.example.com/detail.html?type=stay&amp;id=ubud-garden-hotel</loc></url>
+  <url><loc>https://www.example.com/detail.html?type=stay&amp;id=seminyak-beach-resort</loc></url>
+  <url><loc>https://www.example.com/detail.html?type=stay&amp;id=uluwatu-cliff-villas</loc></url>
+</urlset>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stays in Bali | Fly With Me</title>
+  <meta name="description" content="Hotels, resorts and villas in Bali with live room availability.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Stays in Bali | Fly With Me">
+  <meta property="og:description" content="Hotels, resorts and villas in Bali with live room availability.">
+  <meta property="og:image" content="assets/images/banner.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#223645">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body id="top" data-nav="stays" class="theme-stays">
+
+  <main id="main">
+    <article>
+  
+      <section class="hero" style="background-image:url('assets/images/banner.webp');min-height:560px" aria-labelledby="stay-title">
+        <div class="container">
+          <p class="section-subtitle" style="color:var(--white)">Stays</p>
+          <h1 class="h1 hero-title" id="stay-title">Bali</h1>
+          <p class="hero-text">Hand-picked hotels, resorts and villas across the island — with live room availability.</p>
+          <div class="btn-group"><a href="#find" class="btn btn-primary">Find your stay</a></div>
+        </div>
+      </section>
+  
+      <section class="tour-search" id="find" aria-labelledby="find-title">
+        <div class="container">
+          <h2 class="h2 section-title" id="find-title">Find your next stay</h2>
+          <p class="section-text">Find deals on rooms, hotels and much more.</p>
+  
+          <form class="tour-search-form" data-stay-search novalidate>
+            <div class="input-wrapper field">
+              <label for="area" class="input-label">Location</label>
+              <select name="area" id="area" class="input-field"><option value="">All of Bali</option></select>
+            </div>
+            <div class="input-wrapper field">
+              <label for="guests" class="input-label">Number of guests</label>
+              <input type="number" name="guests" id="guests" min="1" max="12" value="2" required class="input-field" data-error="Enter 1–12 guests.">
+            </div>
+            <div class="input-wrapper field">
+              <label for="checkin" class="input-label">Check-in date</label>
+              <input type="date" name="checkin" id="checkin" required class="input-field" data-error="Choose a check-in date (today or later).">
+            </div>
+            <div class="input-wrapper field">
+              <label for="checkout" class="input-label">Check-out date</label>
+              <input type="date" name="checkout" id="checkout" required class="input-field" data-error="Check-out must be after check-in.">
+            </div>
+            <button type="submit" class="btn btn-secondary"><ion-icon name="search" aria-hidden="true"></ion-icon>Check availability</button>
+          </form>
+        </div>
+      </section>
+  
+      <section class="section popular" id="types" aria-labelledby="types-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-subtitle">Browse by</p>
+            <h2 class="h2 section-title" id="types-title">Property types</h2>
+            <p class="section-text">Whether it's a city-centre hotel, a full-service resort or a villa with its own pool.</p>
+          </div>
+          <ul class="popular-list" data-types></ul>
+        </div>
+      </section>
+  
+      <section class="section package section-alt" id="results" aria-labelledby="res-title">
+        <div class="container">
+          <div class="section-head">
+            <p class="section-subtitle">Popular stays</p>
+            <h2 class="h2 section-title" id="res-title">Our most popular places to stay</h2>
+            <p class="section-text" data-results-text>Choose your dates above to see live availability and total prices.</p>
+          </div>
+          <div class="results-bar">
+            <div class="chip-list" data-type-chips role="group" aria-label="Filter by property type"></div>
+            <div>
+              <label for="sort" class="sr-only">Sort by</label>
+              <select id="sort" class="input-field" data-sort>
+                <option value="popular">Most reviewed</option>
+                <option value="price-asc">Price: low to high</option>
+                <option value="price-desc">Price: high to low</option>
+                <option value="rating">Top rated</option>
+              </select>
+            </div>
+          </div>
+          <p class="results-count" data-count aria-live="polite" style="margin-bottom:18px"></p>
+          <ul class="package-list" data-results></ul>
+        </div>
+      </section>
+  
+      <section class="cta">
+        <div class="container">
+          <div class="cta-content">
+            <p class="section-subtitle">Group or long stay?</p>
+            <h2 class="h2 section-title">We'll find the right place for you</h2>
+            <p class="section-text">Weddings, retreats, family reunions or a month of remote work — tell us what you need.</p>
+          </div>
+          <div class="btn-group"><a href="contact.html?subject=Group%20stay%20in%20Bali" class="btn btn-secondary">Send an enquiry</a></div>
+        </div>
+      </section>
+  
+    </article>
+  </main>
+
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/i18n.js" defer></script>
+  <script src="assets/js/store.js" defer></script>
+  <script src="assets/js/ui.js" defer></script>
+  <script src="assets/js/pages/stays.js" defer></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>
