@@ -306,14 +306,14 @@ window.SEED_DATA = {
   ],
 
   reviews: [
-    { itemId: 'bali-magic', name: 'Hannah K.', rating: 5, date: '2026-08-14', text: 'The sunrise at Ulun Danu was worth the early start. Our guide Made was brilliant.' },
-    { itemId: 'bali-magic', name: 'Tomás R.', rating: 5, date: '2026-07-02', text: 'Perfectly paced — enough free time without feeling like we missed anything.' },
-    { itemId: 'son-doong-adventure', name: 'Priya S.', rating: 5, date: '2026-06-20', text: 'Hard work but the most incredible place I have ever slept. Safety briefing was thorough.' },
-    { itemId: 'greece-weekend', name: 'Liam O.', rating: 5, date: '2026-09-03', text: 'The catamaran sunset was the highlight of our honeymoon.' },
-    { itemId: 'greece-weekend', name: 'Sophie M.', rating: 4, date: '2026-05-28', text: 'Beautiful suite. I would add one more night if you can.' },
-    { itemId: 'kyoto-temples', name: 'Daniel W.', rating: 5, date: '2026-04-11', text: 'Fushimi Inari before 7am, with nobody else there. Magical.' },
-    { itemId: 'swan-paradise', name: 'Aisha B.', rating: 4, date: '2026-08-30', text: 'Lovely gardens and pool, breakfast could be more varied.' },
-    { itemId: 'keramas-villas', name: 'Mark T.', rating: 5, date: '2026-09-18', text: 'Private pool, quiet, and the staff could not do enough for us.' }
+    { itemId: 'bali-magic', name: 'Hannah K.', rating: 5, date: '2024-08-14', text: 'The sunrise at Ulun Danu was worth the early start. Our guide Made was brilliant.' },
+    { itemId: 'bali-magic', name: 'Tomás R.', rating: 5, date: '2024-07-02', text: 'Perfectly paced — enough free time without feeling like we missed anything.' },
+    { itemId: 'son-doong-adventure', name: 'Priya S.', rating: 5, date: '2024-06-20', text: 'Hard work but the most incredible place I have ever slept. Safety briefing was thorough.' },
+    { itemId: 'greece-weekend', name: 'Liam O.', rating: 5, date: '2024-09-03', text: 'The catamaran sunset was the highlight of our honeymoon.' },
+    { itemId: 'greece-weekend', name: 'Sophie M.', rating: 4, date: '2024-05-28', text: 'Beautiful suite. I would add one more night if you can.' },
+    { itemId: 'kyoto-temples', name: 'Daniel W.', rating: 5, date: '2024-04-11', text: 'Fushimi Inari before 7am, with nobody else there. Magical.' },
+    { itemId: 'swan-paradise', name: 'Aisha B.', rating: 4, date: '2024-08-30', text: 'Lovely gardens and pool, breakfast could be more varied.' },
+    { itemId: 'keramas-villas', name: 'Mark T.', rating: 5, date: '2024-09-18', text: 'Private pool, quiet, and the staff could not do enough for us.' }
   ],
 
   testimonials: [

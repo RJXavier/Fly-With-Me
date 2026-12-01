@@ -56,7 +56,7 @@ Then open <http://localhost:8000>.
 
 - Header search (also opens with the <kbd>/</kbd> key) across packages, stays, destinations and help pages
 - Wishlist (heart on any card), saved per account or per browser
-- Currency switcher (USD, AUD, EUR, GBP) and language switcher (English, Spanish, French for the site's menus, buttons and footer) in the footer
+- Currency switcher (USD, CAD, EUR, GBP) and language switcher (English, Spanish, French for the site's menus, buttons and footer) in the footer
 - Accessibility: skip link, labelled controls, keyboard support in menus, search, lightbox and tabs; supports reduced-motion settings
 - SEO: per-page titles and descriptions, Open Graph tags, structured data (travel agency, trips, lodging, FAQ), `sitemap.xml`, `robots.txt`
 - Images converted to WebP (about 15 MB down to about 2.5 MB)

@@ -11,10 +11,10 @@ window.SITE_CONFIG = {
   siteUrl: '',
 
   // Contact details shown across the site
-  phone: '+64 045 955 068',
-  phoneHref: '+64045955068',
+  phone: '+1 (555) 010-0142',
+  phoneHref: '+15550100142',
   email: 'info@flywithme.com',
-  address: '2500 Wollongong, Australia',
+  address: '1250 Harbor Drive, San Diego, CA 92101',
   social: {
     facebook: 'https://facebook.com/',
     twitter: 'https://twitter.com/',
@@ -38,7 +38,7 @@ window.SITE_CONFIG = {
   baseCurrency: 'USD',
   currencies: {
     USD: { symbol: '$', rate: 1 },
-    AUD: { symbol: 'A$', rate: 1.52 },
+    CAD: { symbol: 'C$', rate: 1.36 },
     EUR: { symbol: '€', rate: 0.92 },
     GBP: { symbol: '£', rate: 0.79 }
   },
@@ -46,5 +46,8 @@ window.SITE_CONFIG = {
   languages: { en: 'English', es: 'Español', fr: 'Français' },
 
   // Taxes & fees applied at checkout
-  serviceFeePercent: 5
+  serviceFeePercent: 5,
+
+  // Year shown in the footer copyright line
+  copyrightYear: 2024
 };

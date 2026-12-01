@@ -26,9 +26,9 @@
       .format(usd * rate);
   }
 
-  // Plain dates ("2026-12-05") are local calendar days; full timestamps are converted to local time.
+  // Plain dates ("2024-12-05") are local calendar days; full timestamps are converted to local time.
   const fmtDate = (iso, opts = { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) =>
-    iso ? new Intl.DateTimeFormat(lang() === 'en' ? 'en-GB' : lang(), opts)
+    iso ? new Intl.DateTimeFormat(lang() === 'en' ? 'en-US' : lang(), opts)
       .format(iso.length > 10 ? new Date(iso) : Store.util.parseISO(iso)) : '';
 
   const param = name => new URLSearchParams(location.search).get(name);
@@ -311,7 +311,7 @@
         </form>
       </div></div>
       <div class="footer-bottom"><div class="container">
-        <p class="copyright">&copy; ${new Date().getFullYear()} ${CFG.siteName}. ${t('footer.rights')}</p>
+        <p class="copyright">&copy; ${CFG.copyrightYear} ${CFG.siteName}. ${t('footer.rights')}</p>
         <ul class="footer-bottom-list">
           <li><a href="privacy.html" class="footer-bottom-link">${t('footer.privacy')}</a></li>
           <li><a href="terms.html" class="footer-bottom-link">${t('footer.terms')}</a></li>
